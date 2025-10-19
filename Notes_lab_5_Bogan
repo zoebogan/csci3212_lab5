@@ -1,0 +1,14 @@
+Comparative Analysis:
+When looking at inorder, preorder, and postorder traversal solutions
+a brute force approach would be linear and repeatedly visited each node
+maybe infinitely. However using a DFS or a BFS would be a better and more
+efficient solution as each node will only be visited once. Thus a time complexity
+of O(V * (avg degree)) > O (V + E).
+
+When looking at topological sort and a BFS approach, a brute force solution
+would repeatedly scan the graph for a node with zero dependenices thus leading to 
+an O(V * (V + E)) time complexity. However using a Kahn's Algorithm or BFS 
+approach would pre-calculate dependenices and use a queue to process thoses nodes only when their dependenices are met. So the time complexity of this solution is only O(V + E). 
+
+Reflection: 
+My challenges were mostly with the last two solutions where I implemented a topological sort with BFS approach. Understanding how a queue was involved to track dependenices and nodes took some time and google searching to figure out the best solution. 
